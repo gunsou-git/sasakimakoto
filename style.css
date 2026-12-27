@@ -58,6 +58,7 @@ h3{font-size:1.1rem;line-height:1.6}
 .writing li a:hover{color:var(--sign);text-decoration:underline}
 
 .blog{border-top:1px solid var(--line);padding-top:2.75rem}
+.writing h3 + p{max-width:36em;margin-top:.5rem}
 .blog p{max-width:36em;margin-top:.5rem}
 
 footer{
