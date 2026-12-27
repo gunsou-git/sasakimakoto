@@ -5,6 +5,8 @@ HTMLとCSSだけの静的サイトです。ビルドは不要で、`index.html` 
 - `index.html`: 文章とリンク
 - `privacy.html`: プライバシーポリシー
 - `style.css`: 見た目
+- `sitemap.xml`: 検索エンジンに伝えるページ一覧
+- `ogp.png`: SNSで共有したときの画像
 - `favicon.svg`: タブのアイコン
 
 ## 公開する（GitHub Pages）
@@ -22,3 +24,7 @@ HTMLとCSSだけの静的サイトです。ビルドは不要で、`index.html` 
 ## プライバシーポリシーを見直すとき
 
 アクセス解析、問い合わせフォーム、広告、埋め込みコンテンツなどを追加したら、`privacy.html` の内容も合わせて直してください。
+
+## 内容を更新したとき
+
+経歴や肩書を変えたら、`index.html` の先頭にある説明文と `application/ld+json` の内容も合わせて直してください。`sitemap.xml` の `lastmod` も更新日に変えます。
